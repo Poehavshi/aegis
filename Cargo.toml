@@ -1,0 +1,17 @@
+[package]
+name = "aegis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[[bench]]
+name = "distance"
+harness = false
+
+# Keep debug symbols in optimized builds so `perf` can attribute samples.
+[profile.release]
+debug = true
